@@ -239,6 +239,12 @@ footer a:hover { text-decoration: underline; }
 /* Chinese typesetting */
 html[lang="zh-Hans"] .hero h1, html[lang="zh-Hans"] .chapter h2, html[lang="zh-Hans"] .closing h2 { letter-spacing: 0; line-height: 1.15; }
 html[lang="zh-Hans"] body { line-height: 1.75; }
+/* Community (hidden until DISCORD_INVITE_URL is set) */
+.community .wrap { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 24px 40px; align-items: center; }
+.community p { color: var(--muted); max-width: 52ch; margin-top: 10px; }
+.btn-discord { display: inline-flex; align-items: center; gap: 10px; background: var(--ink); color: var(--paper); text-decoration: none; font-weight: 600; padding: 12px 20px; border-radius: 12px; }
+.btn-discord:hover { opacity: .9; }
+@media (max-width: 720px) { .community .wrap { grid-template-columns: 1fr; } }
 </style>
 </head>
 <body>
@@ -515,6 +521,18 @@ html[lang="zh-Hans"] body { line-height: 1.75; }
   </div>
 </section>
 
+<!-- COMMUNITY: hidden until DISCORD_INVITE_URL (in the script at the bottom) is set -->
+<section class="band community" id="community" aria-labelledby="community-title" hidden>
+  <div class="wrap">
+    <div>
+      <span class="eyebrow" data-zh="社区">Community</span>
+      <h2 id="community-title" style="font-size:var(--step-2);margin-top:8px" data-zh="加入 Daypost 社区。">Join the Daypost community.</h2>
+      <p data-zh="在 Discord 上分享你的足迹和日记习惯，提出功能建议，抢先了解新版本。">Share how you journal and where you've been, suggest features, and hear about new versions first on Discord.</p>
+    </div>
+    <a class="btn-discord" data-discord href="#" data-zh="加入 Discord">Join on Discord</a>
+  </div>
+</section>
+
 <section class="closing" aria-labelledby="close-title">
   <div class="wrap">
     <h2 id="close-title" data-zh="从今天开始。">Start with today.</h2>
@@ -541,6 +559,7 @@ html[lang="zh-Hans"] body { line-height: 1.75; }
         <li><a href="#write" data-zh="写日记">Journal</a></li>
         <li><a href="#footprint" data-zh="足迹">Footprint</a></li>
         <li><a href="#faq" data-zh="常见问题">FAQ</a></li>
+        <li hidden data-discord-item><a data-discord href="#">Discord</a></li>
       </ul>
     </div>
     <div>
@@ -559,6 +578,14 @@ html[lang="zh-Hans"] body { line-height: 1.75; }
 </footer>
 
 <script>
+// Set to the Discord invite (e.g. "https://discord.gg/xxxx") to show the Community section and footer link.
+var DISCORD_INVITE_URL = "https://discord.gg/rhCkUMNS4";
+(function () {
+  if (!/^https:\/\/(discord\.gg|discord\.com\/invite)\//.test(DISCORD_INVITE_URL)) return;
+  document.querySelectorAll('[data-discord]').forEach(function (a) { a.href = DISCORD_INVITE_URL; a.rel = 'noopener'; });
+  document.getElementById('community').hidden = false;
+  document.querySelectorAll('[data-discord-item]').forEach(function (li) { li.hidden = false; });
+})();
 (function () {
   var html = document.documentElement;
   var btn = document.getElementById('lang-toggle');
