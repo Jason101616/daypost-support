@@ -96,6 +96,8 @@ p { margin: 0; }
 .badge-link img { height: 54px; width: auto; }
 .cta .note { color: var(--night-muted); font-size: 0.92rem; }
 .hero-phone { align-self: end; justify-self: center; position: relative; }
+.route-bg { -webkit-mask-image: linear-gradient(90deg, transparent 0, transparent calc(50% + 40px), #000 calc(50% + 160px)); mask-image: linear-gradient(90deg, transparent 0, transparent calc(50% + 40px), #000 calc(50% + 160px)); }
+@media (max-width: 860px) { .route-bg { -webkit-mask-image: linear-gradient(180deg, transparent 0, transparent 52%, #000 70%); mask-image: linear-gradient(180deg, transparent 0, transparent 52%, #000 70%); } }
 .route-bg { position: absolute; inset: 0; width: 100%; height: 100%; z-index: 0; pointer-events: none; }
 .route-bg .streets path { stroke: #262b58; stroke-width: 1.2; fill: none; }
 .route-bg .trail { fill: none; stroke: url(#rg); stroke-width: 4; stroke-linecap: round; stroke-dasharray: 1400; stroke-dashoffset: 1400; animation: draw 3.2s 0.3s cubic-bezier(.6,.1,.2,1) forwards; }
@@ -126,30 +128,33 @@ p { margin: 0; }
 .chapter h2 { font-size: var(--step-3); line-height: 1.02; font-weight: 800; }
 .chapter p { color: var(--muted); font-size: var(--step-1); max-width: 40ch; }
 .verb { display: inline-flex; gap: 10px; align-items: baseline; }
-.feature { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: clamp(28px, 6vw, 80px); align-items: center; }
+.feature { display: grid; grid-template-columns: minmax(0, 1fr) minmax(320px, 520px); gap: clamp(32px, 5vw, 72px); align-items: center; }
 .feature + .feature { margin-top: clamp(64px, 8vw, 104px); }
-.feature.flip { grid-template-columns: auto minmax(0, 1fr); }
+.feature.flip { grid-template-columns: minmax(320px, 520px) minmax(0, 1fr); }
+.feature > .shots, .feature > .draft, .feature > .plan { justify-self: center; min-width: 0; }
 .feature.flip .feature-copy { order: 2; }
-.feature-copy { display: grid; gap: 16px; min-width: 0; max-width: 34rem; }
+.feature-copy { display: grid; gap: 16px; min-width: 0; max-width: 38rem; }
+.feature-copy > p, .feature-copy > .ticks { max-width: 38ch; }
 .feature-copy h3 { font-size: var(--step-2); line-height: 1.12; font-weight: 700; }
 .feature-copy > p { color: var(--muted); }
 .ticks { list-style: none; margin: 4px 0 0; padding: 0; display: grid; gap: 10px; }
 .ticks li { display: grid; grid-template-columns: 18px 1fr; gap: 10px; align-items: start; }
 .ticks li::before { content: ""; width: 9px; height: 9px; margin-top: 0.55em; border-radius: 50%; border: 2.5px solid var(--route-b); }
-.shots { display: flex; gap: 18px; align-items: flex-end; }
+.shots { display: flex; gap: 18px; align-items: flex-end; justify-content: center; max-width: 100%; }
+.shots figure { min-width: 0; }
 .shots .phone { width: min(260px, 62vw); }
-.shots .phone.small { width: min(220px, 52vw); margin-bottom: 36px; }
+.shots .phone.small { width: min(220px, 40vw); margin-bottom: 36px; }
 .caption { margin-top: 12px; color: var(--muted); text-align: center; }
 figure { margin: 0; }
-@media (max-width: 860px) {
-  .feature, .feature.flip { grid-template-columns: 1fr; }
+@media (max-width: 960px) {
+  .feature, .feature.flip { grid-template-columns: minmax(0, 1fr); }
   .feature.flip .feature-copy { order: 0; }
   .shots { justify-content: center; }
   .shots .phone.small { display: none; }
 }
 
 /* AI draft card */
-.draft { background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius); padding: 22px; width: min(400px, 100%); display: grid; gap: 14px; box-shadow: 0 20px 40px -28px #15183a55; }
+.draft { background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius); padding: 22px; width: 100%; max-width: 420px; display: grid; gap: 14px; box-shadow: 0 20px 40px -28px #15183a55; }
 .draft-head { display: flex; justify-content: space-between; align-items: center; gap: 12px; color: var(--muted); }
 .draft-tag { font: 600 0.8rem var(--font-body); color: var(--gold); background: var(--gold-soft); padding: 4px 10px; border-radius: 999px; }
 .draft h4 { margin: 0; font: 700 1.25rem var(--font-display); }
@@ -183,7 +188,7 @@ figure { margin: 0; }
 
 /* Trips */
 .soon { font: 600 0.8rem var(--font-body); color: var(--route-c); border: 1px solid currentColor; border-radius: 999px; padding: 2px 10px; vertical-align: middle; letter-spacing: 0; }
-.plan { background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius); padding: 20px; width: min(400px, 100%); display: grid; gap: 12px; }
+.plan { background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius); padding: 20px; width: 100%; max-width: 420px; display: grid; gap: 12px; }
 .plan-day { display: grid; grid-template-columns: 64px 1fr; gap: 12px; align-items: start; padding-top: 12px; border-top: 1px dashed var(--line); }
 .plan-day:first-of-type { border-top: 0; padding-top: 0; }
 .plan-day b { font: 700 0.95rem var(--font-display); }
@@ -283,9 +288,6 @@ html[lang="zh-Hans"] body { line-height: 1.75; }
     <circle class="stop" cx="430" cy="380" r="7" stroke="#f08a4b" style="animation-delay:1.3s"/>
     <circle class="stop" cx="800" cy="240" r="7" stroke="#ec5a86" style="animation-delay:2.2s"/>
     <circle class="stop" cx="1150" cy="70" r="7" stroke="#9a6bf2" style="animation-delay:3.3s"/>
-    <text x="88" y="612" style="animation-delay:.5s">08:48 · 37.761° N</text>
-    <text x="448" y="404" style="animation-delay:1.5s">11:00 · Ocean Beach</text>
-    <text x="818" y="266" style="animation-delay:2.4s">12:30 · lunch</text>
   </svg>
   <div class="wrap">
     <div class="hero-copy">
