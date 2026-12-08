@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Daypost Privacy Policy</title>
-<meta name="description" content="Daypost privacy policy: no account, no tracking, no data collection.">
+<meta name="description" content="Daypost privacy policy: no account, no Daypost server, no tracking. Optional AI features send only what you choose to the provider you set up.">
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
@@ -12,12 +12,13 @@
   <header>
     <p class="eyebrow"><a href="./">Daypost</a></p>
     <h1>Privacy Policy</h1>
-    <p class="lede">Last updated: December 2, 2026</p>
+    <p class="lede">Last updated: December 8, 2026</p>
   </header>
 
   <section>
     <h2>The short version</h2>
-    <p>Daypost does not collect, sell, or share your data. There is no Daypost account, no Daypost server, no advertising, and no analytics or tracking.</p>
+    <p>Daypost has no account and no server, and it does no advertising or tracking. The developer never receives your journal, your photos, your locations or your chats, and never sells or shares them.</p>
+    <p>A few optional features send data to services that <strong>you</strong> choose. The main one is the AI Assistant, which uses an AI provider you set up with your own key. Each of these features is off until you turn it on, and this page says exactly what each one sends.</p>
   </section>
 
   <section>
@@ -27,17 +28,63 @@
 
   <section>
     <h2>Photos</h2>
-    <p>If you allow it, Daypost reads your Photos library on your device to show the photos and videos you took on each journal day. Access is read-only: Daypost stores references to your photos, never copies of the originals, and never uploads your photos. So that your other devices can show a placeholder while a photo is still syncing through iCloud Photos, Daypost keeps a tiny blurred preview (about 25 bytes, unreadable as a picture) in your private iCloud database, in an encrypted field only your devices can read. You can change or revoke this permission at any time in Settings &rarr; Privacy &amp; Security &rarr; Photos.</p>
+    <p>If you allow it, Daypost reads your Photos library on your device to show the photos and videos you took on each journal day. Access is read-only. Daypost stores references to your photos, never copies of the originals, and never uploads your photos.</p>
+    <p>While a photo is still syncing through iCloud Photos, your other devices show a placeholder. For that, Daypost keeps a tiny blurred preview (about 25 bytes, unreadable as a picture) in your private iCloud database, in an encrypted field only your devices can read.</p>
+    <p>You can change or revoke this permission at any time in Settings &rarr; Privacy &amp; Security &rarr; Photos.</p>
   </section>
 
   <section>
-    <h2>Location</h2>
-    <p>Location details attached to your photos or entries are read and stored only on your device and in your iCloud, as part of your journal. They are never sent to the developer.</p>
+    <h2>Location and Footprint</h2>
+    <p>Location details attached to your photos or entries are read and stored only on your device and in your iCloud, as part of your journal.</p>
+    <p>If you turn on Footprint, Daypost records where you have been in the background, using the location permission you grant. These places and routes are stored on your device and in your own iCloud so they can sync between your devices. They are never sent to the developer.</p>
+    <p>You can pause Footprint, delete days, or turn location access off at any time in Settings &rarr; Privacy &amp; Security &rarr; Location Services.</p>
+  </section>
+
+  <section>
+    <h2>AI features</h2>
+    <p>The AI Assistant and AI drafts are optional. They work only after you add an AI provider yourself, for example Anthropic (Claude), OpenAI, Google (Gemini), OpenRouter or another compatible service, with your own key or account.</p>
+    <p>When you use them, Daypost sends the text of your request directly from your device to that provider. It also sends whatever you choose to include, such as journal text, photos you attach, files, or results from tools you have allowed.</p>
+    <p>Daypost has no server in between and receives none of it. The provider's own privacy policy and terms govern what it does with the data. Your keys are stored in your device's Keychain.</p>
+    <p>Chats are stored on your device. If you turn on chat sync, they are also stored in your own iCloud, in an encrypted field only your devices can read.</p>
+  </section>
+
+  <section>
+    <h2>Assistant device tools</h2>
+    <p>Each tool below has its own switch under Me &rarr; Assistant &rarr; Device. Every switch is off by default, and the Assistant asks you again the first time it is used in a chat. Actions that change something, such as running a scene, writing a tag or setting an alarm, are confirmed every time.</p>
+    <ul>
+      <li><strong>Weather:</strong> the place you ask about is sent to Apple Weather (WeatherKit). The forecast is then sent to your AI provider.</li>
+      <li><strong>Maps:</strong> searches and route endpoints are sent to Apple Maps. The results are then sent to your AI provider.</li>
+      <li><strong>Location:</strong> when you ask, your current location is sent to your AI provider.</li>
+      <li><strong>Home:</strong> accessory names, rooms, states and scenes are sent to your AI provider.</li>
+      <li><strong>NFC tags:</strong> the contents of tags you scan are sent to your AI provider.</li>
+      <li><strong>Clipboard:</strong> text, links or images you paste are sent to your AI provider.</li>
+      <li><strong>Music:</strong> the now-playing item and library matches are sent to your AI provider.</li>
+      <li><strong>Alarms, timers and notifications:</strong> only the ones the Assistant created are listed to your AI provider.</li>
+      <li><strong>Speak aloud and text analysis:</strong> these run on your device and send nothing.</li>
+    </ul>
+  </section>
+
+  <section>
+    <h2>Health data</h2>
+    <p>If you turn on the Assistant's Health tool and allow it in a chat, Daypost reads the Health data needed to answer your question and sends it to the AI provider you chose. Access is read only, and Daypost asks Health only for the data types the question needs. Daypost has no server and receives none of it.</p>
+    <p>Daypost never uses Health data for advertising, marketing or other use-based data mining. It never sells Health data or shares it with data brokers, and its analytics never include Health data.</p>
+    <p>Chats that mention Health data stay on your devices, and in your own iCloud only if you turned on chat sync. You can turn Health access off at any time in the Health app or in Settings &rarr; Privacy &amp; Security &rarr; Health.</p>
+  </section>
+
+  <section>
+    <h2>Voice</h2>
+    <p>Dictation in the Assistant uses Apple's on-device speech recognition, so your voice does not leave your device.</p>
+    <p>Reading replies aloud uses Apple's built-in voices by default. If you choose a third-party voice service and add your own key, the text being read is sent to that service.</p>
+  </section>
+
+  <section>
+    <h2>Connected services</h2>
+    <p>If you add MCP servers, or allow the Assistant to browse the web, Daypost sends the requests you or the Assistant make to those servers and websites. Sign-in tokens for them are stored in your Keychain.</p>
   </section>
 
   <section>
     <h2>Data we collect</h2>
-    <p>None. If you email us for support, we use your email address and message only to reply to you, and we do not share them.</p>
+    <p>None. This version of Daypost includes no analytics. If you email us for support, we use your email address and message only to reply to you, and we do not share them.</p>
   </section>
 
   <section>
