@@ -321,7 +321,7 @@ html[lang="zh-Hans"] body { line-height: 1.75; }
       </div>
     </div>
     <div class="hero-phone">
-      <div class="phone"><img src="img/shot-footprint.jpg" alt="Daypost day replay: a route across San Francisco from home to Ocean Beach, with a play button and a timeline of places" width="1320" height="2868" fetchpriority="high"></div>
+      <div class="phone"><img src="img/shot-footprint.jpg" alt="Daypost Footprint: a day in Kyoto on the map, with the route between stops and the day's distance, places and time on the move" width="1320" height="2868" fetchpriority="high"></div>
     </div>
   </div>
 </section>
@@ -347,28 +347,24 @@ html[lang="zh-Hans"] body { line-height: 1.75; }
         </ul>
       </div>
       <div class="shots">
-        <figure><div class="phone small"><img src="img/shot-journal.jpg" alt="Journal list with sample entries such as Biked to the ocean and Fushimi Inari before the crowds" width="1320" height="2868" loading="lazy"></div></figure>
+        <figure><div class="phone small"><img src="img/shot-journal.jpg" alt="Journal list with sample entries such as Market morning, Ginkgo walk and Through the torii gates" width="1320" height="2868" loading="lazy"></div></figure>
         <figure><div class="phone"><img src="img/shot-today.jpg" alt="Today screen with the day's route map and a card to start writing" width="1320" height="2868" loading="lazy"></div></figure>
       </div>
     </div>
 
     <div class="feature flip" id="ai">
       <div class="feature-copy">
-        <span class="eyebrow" data-zh="可选 · 用你自己的密钥">Optional · your own key</span>
+        <span class="eyebrow" data-zh="可选 · 用你自己的 AI">Optional · your own AI</span>
         <h3 data-zh="从当天的草稿开始写。">Start from a draft of your day.</h3>
-        <p data-zh="不知道从何写起？Daypost 可以根据当天的地点、行程和照片时间，用你自己的 Anthropic 或 OpenAI API 密钥起草一段日记。草稿只是起点，由你修改，加入前什么都不会保存。">Blank page? Daypost can draft an entry from the day's places, trips and photo times, using your own Anthropic or OpenAI API key. You edit it, and nothing is saved until you add it.</p>
+        <p data-zh="不知道从何写起？Daypost 可以根据当天的地点、路线和照片时间起草一段日记，加入时当天的照片也会一起带进来。用你自己的 Anthropic、OpenAI、Gemini、OpenRouter 等密钥，或者直接用 ChatGPT 账号登录。草稿只是起点，由你修改，加入前什么都不会保存。">Blank page? Daypost can draft an entry from the day's places, route and photo times, and the day's photos come along when you add it. Use your own Anthropic, OpenAI, Gemini or OpenRouter key, or sign in with your ChatGPT account. You edit it, and nothing is saved until you add it.</p>
         <ul class="ticks">
           <li data-zh="Daypost 没有服务器，也没有自己的 AI。请求直接从你的设备发到你选择的服务商。">Daypost has no server and no AI of its own. The request goes straight from your device to the provider you chose.</li>
           <li data-zh="发送前会先告诉你会发什么，并让你查看完整内容。不发送图片、文件名或坐标。">Before anything is sent, you see exactly what will go. No images, file names or coordinates.</li>
-          <li data-zh="密钥保存在设备的钥匙串里。默认关闭。">Your key stays in this device's Keychain. Off until you add one.</li>
+          <li data-zh="密钥和登录信息保存在设备的钥匙串里。默认关闭。">Keys and sign-ins stay in this device's Keychain. Off until you add one.</li>
         </ul>
       </div>
-      <div class="draft" aria-label="Example of an AI draft (illustration)" data-zh-label="AI 草稿示例（示意图）">
-        <div class="draft-head"><span class="draft-tag" data-zh="草稿">Draft</span><span class="mono">Thu, Dec 3</span></div>
-        <h4 data-zh="骑车去海边">Biked to the ocean</h4>
-        <p data-zh="早上在 18 街的面包店买了咖啡，然后骑车穿过公园，绕到 Stow Lake，十一点前到了 Ocean Beach。在那儿待了一个多小时，午饭在 Inner Sunset。晚上沿着 Valencia Street 散步回家。">Coffee at the bakery on 18th, then a long ride through the park past Stow Lake to Ocean Beach just before eleven. Stayed over an hour. Lunch in the Inner Sunset, and an evening walk home along Valencia Street.</p>
-        <div class="from"><span class="chip">8 places</span><span class="chip">11 mi</span><span class="chip">cycle · bus · walk</span></div>
-        <div class="draft-actions" aria-hidden="true"><span class="btn-fake" data-zh="重写">Try again</span><span class="btn-fake primary" data-zh="加入日记">Add to entry</span></div>
+      <div class="shots">
+        <figure><div class="phone"><img src="img/shot-draft.jpg" alt="Draft with AI: a drafted entry about a day at Fushimi Inari, Tofuku-ji, Nishiki Market and Pontocho Alley, with Draft Again, Copy and Add to Entry" width="1320" height="2868" loading="lazy"></div></figure>
       </div>
     </div>
   </div>
@@ -457,14 +453,39 @@ html[lang="zh-Hans"] body { line-height: 1.75; }
     <div class="feature">
       <div class="feature-copy">
         <span class="eyebrow" data-zh="计划">Plan</span>
-        <h3 id="trips-title"><span data-zh="旅行">Trips</span> <span class="soon" data-zh="即将推出">Coming soon</span></h3>
-        <p data-zh="把一篇攻略的链接、截图或文字交给 Daypost，它会提取出里面的地方，排成逐日路线。出发后，再和足迹对照：计划去了哪里，实际走了哪里。">Give Daypost a travel guide as a link, screenshots or text. It picks out the places and lays them out day by day. Once you're there, your footprint shows the plan next to what you actually did.</p>
+        <h3 id="trips-title" data-zh="把一篇攻略变成一份行程。">Turn any guide into a trip.</h3>
+        <p data-zh="把一篇攻略的链接、截图或文字交给 Daypost，它会提取出里面的地方，在 Apple 地图上找到它们，排成逐日路线。出发后，再和足迹对照：计划去了哪里，实际走了哪里。">Give Daypost a travel guide as a link, screenshots or text. It picks out the places, finds them on Apple Maps and lays them out day by day. Once you're there, your footprint shows the plan next to what you actually did.</p>
+        <ul class="ticks">
+          <li data-zh="小红书、公众号等分享链接，连帖子图片里的文字也会读">Share links from RedNote, WeChat articles and more, including the text inside a post's pictures</li>
+          <li data-zh="从其他 App 直接分享到 Daypost，或粘贴刚复制的链接">Share straight from another app, or paste the link you just copied</li>
+          <li data-zh="让 AI 帮你按天数和节奏排一份新行程，或回答关于行程的问题">Ask AI to plan a new trip at your pace, or answer questions about one</li>
+          <li data-zh="没有连接 AI 也能自己列地点，Apple 地图照样帮你找到">No AI connected? List places yourself; Apple Maps still finds them</li>
+        </ul>
       </div>
-      <div class="plan" aria-label="Illustration of a planned trip" data-zh-label="旅行计划示意图">
-        <div class="draft-head"><b data-zh="京都 · 2 天">Kyoto · 2 days</b><span class="mono">Oct 13–14</span></div>
-        <div class="plan-day"><b data-zh="第 1 天">Day 1</b><ol><li>Fushimi Inari Taisha</li><li>Tofuku-ji</li><li>Kiyomizu-dera</li><li>Gion</li></ol></div>
-        <div class="plan-day"><b data-zh="第 2 天">Day 2</b><ol><li>Arashiyama Bamboo Grove</li><li>Tenryu-ji</li><li>Nishiki Market</li></ol></div>
-        <div class="plan-legend mono"><span><i class="dash"></i><span data-zh="计划">planned</span></span><span><i></i><span data-zh="实际">actual</span></span></div>
+      <div class="shots">
+        <figure><div class="phone small"><img src="img/shot-trip-plan.jpg" alt="A Kyoto trip plan with planned and actual routes on the map and Day 1 stops marked as visited" width="1320" height="2868" loading="lazy"></div></figure>
+        <figure><div class="phone"><img src="img/shot-trip-import.jpg" alt="Import places: a pasted guide link turned into 10 Kyoto places, ready to add to a plan" width="1320" height="2868" loading="lazy"></div></figure>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ASSISTANT -->
+<section class="band" id="assistant" aria-labelledby="assistant-title">
+  <div class="wrap">
+    <div class="feature flip">
+      <div class="feature-copy">
+        <span class="eyebrow" data-zh="可选 · 用你自己的 AI">Optional · your own AI</span>
+        <h3 id="assistant-title" data-zh="问问你的日记。">Ask your journal anything.</h3>
+        <p data-zh="Daypost 助手可以读你的日记、足迹和旅行，回答“去年秋天在京都吃了什么”这类问题，也能帮你写日记、加日程或提醒。它用的是你自己连接的 AI。">The Daypost Assistant can read your journal, footprint and trips to answer questions like "what did I eat in Kyoto last fall?", and help you write an entry, add an event or set a reminder. It runs on the AI you connected.</p>
+        <ul class="ticks">
+          <li data-zh="每种数据默认关闭，第一次读取前都会先问你">Every kind of data is off until you allow it, and it asks before first reading it</li>
+          <li data-zh="保存日记、添加日程或提醒之前，每次都会征得你同意">It asks every time before it saves an entry, adds an event or sets a reminder</li>
+          <li data-zh="对话可以在你的设备之间通过 iCloud 同步">Chats can sync between your devices through iCloud</li>
+        </ul>
+      </div>
+      <div class="shots">
+        <figure><div class="phone"><img src="img/shot-assistant.jpg" alt="Assistant chat answering What did I eat in Kyoto? from journal entries and footprint" width="1320" height="2868" loading="lazy"></div></figure>
       </div>
     </div>
   </div>
@@ -481,7 +502,7 @@ html[lang="zh-Hans"] body { line-height: 1.75; }
     <div class="privacy-grid">
       <div><h3 data-zh="无需账号">No account</h3><p data-zh="不用注册，不用登录，没有广告，没有追踪。">Nothing to sign up for or log in to. No ads, no tracking.</p></div>
       <div><h3 data-zh="存在你的 iCloud">In your iCloud</h3><p data-zh="日记和足迹以文件形式存放在 Daypost 在你 iCloud 中的私有容器里，并在你的 iPhone 和 Mac 之间同步。">Entries and footprint are files in Daypost's private container in your own iCloud, synced between your iPhone and Mac.</p></div>
-      <div><h3 data-zh="AI 由你决定">AI on your terms</h3><p data-zh="AI 草稿默认关闭，只在你添加自己的密钥并同意后才会使用。">The AI draft is off until you add your own key and agree to what it sends.</p></div>
+      <div><h3 data-zh="AI 由你决定">AI on your terms</h3><p data-zh="AI 草稿、旅行和助手默认关闭，只在你连接自己的 AI（密钥或 ChatGPT 账号）并同意要发送的内容后才会使用。">AI drafts, Trips and the Assistant stay off until you connect your own AI (a key or your ChatGPT account) and agree to what it sends.</p></div>
     </div>
     <p style="margin-top:24px"><a href="privacy.html" data-zh="阅读隐私政策 →">Read the privacy policy →</a></p>
   </div>
