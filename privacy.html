@@ -4,82 +4,133 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Daypost Privacy Policy</title>
-<meta name="description" content="Daypost privacy policy: no account, no Daypost server, no tracking. Optional AI features send only what you choose to the provider you set up.">
+<meta name="description" content="Daypost privacy policy: no account, no Daypost server, no tracking. AI is optional and sends data from your device to the provider you set up.">
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
 <main>
   <header>
-    <p class="eyebrow"><a href="./">Daypost</a></p>
+    <p class="eyebrow"><a href="./">Daypost</a> · <a href="privacy-zh.html" lang="zh-Hans" hreflang="zh-Hans">中文</a></p>
     <h1>Privacy Policy</h1>
-    <p class="lede">Last updated: December 12, 2026</p>
+    <p class="lede">Last updated: December 24, 2026</p>
   </header>
 
   <section>
     <h2>The short version</h2>
     <p>Daypost has no account and no server, and it does no advertising or tracking. The developer never receives your journal, your photos, your locations or your chats, and never sells or shares them.</p>
-    <p>A few optional features send data to services that <strong>you</strong> choose. The main one is the AI Assistant, which uses an AI provider you set up with your own key. Each of these features is off until you turn it on, and this page says exactly what each one sends.</p>
+    <p>Your journal stays on your devices and in your own iCloud. The app also uses services from Apple and a few public services such as software download servers; they are listed below.</p>
+    <p>AI is optional and stays off until you connect a provider that <strong>you</strong> choose. Once you have connected one, the chat on iPhone can read your journal without asking you first: entries, places, trips, Footprint and the photos of a day. Before it looks at other personal things on your iPhone or changes something there, it asks you, unless you have told it not to. This page says exactly what each feature sends.</p>
   </section>
 
   <section>
     <h2>Your journal</h2>
-    <p>Your entries are stored as files on your device and in Daypost's private container in <strong>your own</strong> iCloud account, so they can sync between your iPhone and Mac. The developer has no access to this data. Apple's handling of iCloud data is covered by Apple's privacy policy.</p>
+    <p>Your entries and trips are stored on your device and in Daypost's private space in <strong>your own</strong> iCloud account, so they can sync between your iPhone and Mac. The developer has no access to this data. Apple's handling of iCloud data is covered by Apple's privacy policy.</p>
+    <p>Exports, backups and files you share go only where you send them. Widgets and the share sheet work on your device.</p>
   </section>
 
   <section>
     <h2>Photos</h2>
-    <p>If you allow it, Daypost reads your Photos library on your device to show the photos and videos you took on each journal day. Access is read-only. Daypost stores references to your photos, never copies of the originals, and never uploads your photos.</p>
-    <p>While a photo is still syncing through iCloud Photos, your other devices show a placeholder. For that, Daypost keeps a tiny blurred preview (about 25 bytes, unreadable as a picture) in your private iCloud database, in an encrypted field only your devices can read.</p>
+    <p>If you allow it, Daypost reads your Photos library on your device to show the photos and videos you took on each journal day. Your journal keeps references to them, not copies of the originals. It adds to your library only when you save something to it or let the chat do it, for example a picture or an album.</p>
+    <p>Photos and videos leave your device for an AI provider only through the AI features described below, as smaller pictures, or if you or the assistant send a file some other way, for example with a tool that reaches the internet.</p>
+    <p>While a photo is still syncing through iCloud Photos, your other devices show a placeholder. For that, Daypost keeps a tiny blurred preview (unreadable as a picture) in your private iCloud database, in an encrypted field only your devices can read.</p>
     <p>You can change or revoke this permission at any time in Settings &rarr; Privacy &amp; Security &rarr; Photos.</p>
   </section>
 
   <section>
     <h2>Location and Footprint</h2>
-    <p>Location details attached to your photos or entries are read and stored only on your device and in your iCloud, as part of your journal.</p>
-    <p>If you turn on Footprint, Daypost records where you have been in the background, using the location permission you grant. These places and routes are stored on your device and in your own iCloud so they can sync between your devices. They are never sent to the developer.</p>
+    <p>If you turn on Footprint recording, Daypost records where you have been, also in the background, using the location permission you grant. Footprint can also be filled from photos, files and Apple Health workouts that you choose to use. These places and routes are kept on your device and in your own iCloud. Routes read from Apple Health workouts stay on your iPhone.</p>
+    <p>To show names, maps and routes, Daypost sends coordinates and searches to Apple Maps. When you add a place to an entry, a position rounded to about a kilometre is sent to Apple Weather to fetch the weather; you can turn weather off.</p>
+    <p>Location details also reach your AI provider when you use an AI feature that includes them, described below. The developer never receives them.</p>
     <p>You can pause Footprint, delete days, or turn location access off at any time in Settings &rarr; Privacy &amp; Security &rarr; Location Services.</p>
   </section>
 
   <section>
     <h2>AI features</h2>
-    <p>The AI Assistant and AI drafts are optional. They work only after you add an AI provider yourself, for example Anthropic (Claude), OpenAI, Google (Gemini), OpenRouter or another compatible service, with your own key or account.</p>
-    <p>When you use them, Daypost sends the text of your request directly from your device to that provider. It also sends whatever you choose to include, such as journal text, photos you attach, files, or results from tools you have allowed.</p>
-    <p>Daypost has no server in between and receives none of it. The provider's own privacy policy and terms govern what it does with the data. Your keys are stored in your device's Keychain.</p>
-    <p>Chats are stored on your device. If you turn on chat sync, they are also stored in your own iCloud, in an encrypted field only your devices can read.</p>
+    <p>Chat, the Assistant on Mac, AI drafts and AI help with trips are optional. They work only after you add an AI provider yourself, for example Anthropic (Claude), OpenAI, Google (Gemini), OpenRouter or another compatible service, with your own key or account. AI features are not available in every region.</p>
+    <p>Requests go directly from your device to that provider, or to the backup providers or models you set up. Daypost has no server in between and receives none of it. The provider's own privacy policy and terms govern what it does with the data.</p>
+    <p>Your keys and sign-ins are kept in the Keychain. Keys you add for Chat on iPhone can sync to your other devices through iCloud Keychain.</p>
   </section>
 
   <section>
-    <h2>Assistant device tools</h2>
-    <p>Each tool below has its own switch under Me &rarr; Assistant &rarr; Device. Every switch is off by default, and the Assistant asks you again the first time it is used in a chat. Actions that change something, such as running a scene, writing a tag or setting an alarm, are confirmed every time.</p>
+    <h2>AI drafts</h2>
+    <p>Before a draft is made, Daypost shows what will be sent, and nothing goes until you tap to send it. Unless you change the choices, a draft includes the text already in the entry and transcripts of its voice notes, the day's places, times, trips and route (coordinates rounded to about 10 metres), and the photos and videos selected for the day. Daypost preselects some of them, and you can select all.</p>
+    <p>Photos and video frames are sent as smaller new pictures without file names or location metadata, together with their times, places and labels worked out on your device. A video is sent as a few still frames, not as a video or its sound.</p>
+    <p>You can also choose to add trip plans and stop notes, visit notes and ratings, every recorded route point, chat messages or notes you pick, calendar event titles and times, weather, and Apple Health summaries such as steps, sleep, heart rate and workouts. Weather sends an approximate route position to Apple Weather. Your choice may be remembered for that provider.</p>
+    <p>With &ldquo;Show map and location labels&rdquo; off, Daypost leaves places and routes out. You can turn off sending pictures on the preview. Routes from Apple Health workouts are not included.</p>
+  </section>
+
+  <section>
+    <h2>Trips</h2>
+    <p>When you paste a link, your device opens that page and downloads its pictures, so the site sees your device's IP address. Screenshots and pictures are read on your device; only the words go to your AI provider.</p>
+    <p>Planning sends the destination, number of days and your wishes. A question sends your question and the trip's name, destination, dates and stop names. Adjusting a day sends that day's stops and your request, and your stop notes if you include them. Place names are looked up with Apple Maps.</p>
+    <p>On Mac you can also add AI context to a trip request (see below).</p>
+  </section>
+
+  <section>
+    <h2>Chat on iPhone</h2>
+    <p>Each message goes to your provider with the conversation, saved memories and anything you attach. Photos are sent as smaller pictures without their location, with the time they were taken; a video as still frames without sound; documents as their text or page pictures. The original files stay in the chat on your device, where the assistant's tools can read them, including details stored in them.</p>
+    <p>While your journal is unlocked, the assistant can read it by itself in any chat, without asking: entries (including searching all of them), a day's places, photos and videos, your trips, and Footprint with coordinates and route points. Footprint is not read while &ldquo;Show map and location labels&rdquo; is off. What it reads is sent to your provider. The other tools of your iPhone, including its Photos tool, ask first, as described below.</p>
+    <p>Chats are stored on your device. Chat sync is off until you turn it on. When it is on, chats and their files, memories, skills, provider settings, MCP server settings and the names and notes of environment variables are copied to your private iCloud database. They are protected by iCloud's standard encryption, not stored in end-to-end encrypted fields.</p>
+    <p>API keys and the values of environment variables are not copied into that database; they travel only through iCloud Keychain. MCP server settings are different: headers, tokens and environment values that you typed into them go into the database. Earlier versions also copied keys and values there. This version overwrites those copies while chat sync is on; if you have turned it off, or turned off syncing of providers, they can stay.</p>
+    <p>If you set up Backup &amp; Restore with a server or folder, the backup goes there.</p>
+  </section>
+
+  <section>
+    <h2>Things that run by themselves</h2>
+    <p>On iPhone, the Feed writes a card every day only if you turn on &ldquo;Write it every day&rdquo;, which is off at first. When it is on and the app runs, it may send your provider new messages you wrote in chats with memory on, your goals and saved notes, to prepare a card. The daily card does not read your journal entries. If you used an earlier version, check this switch in Feed settings. You can also turn off &ldquo;Prepare from my chats&rdquo; there.</p>
+    <p>&ldquo;Write it now&rdquo; writes only when you tap it. It sends the topic you typed for the Feed. Without a topic it sends your goals, saved notes and recent chat messages, and if there is nothing among them to write about, excerpts of recent journal entries.</p>
+    <p>Scheduled tasks, goal check-ins and watched web pages that you set up also run by themselves and send what they need to your provider and to the pages they watch. A notification does not by itself send anything.</p>
+  </section>
+
+  <section>
+    <h2>Assistant on Mac</h2>
+    <p>Each kind of data (journal, Footprint, trips, photos, calendar, web, email, connected services, memory) has a switch that is off until you turn it on. In each chat the Assistant asks before it first reads a kind of data, and asks before it changes your journal, calendar or reminders, prepares an email or acts on a web page. It can work with its own files and folders you add.</p>
+    <p>With AI context, you choose days and sources to send with a draft, a chat or a trip request: entries, places and routes, photos, video frames and words spoken in videos (recognised on your Mac), trip plans, weather, Health, calendar and chats. A provider is asked about separately for new kinds of data.</p>
+    <p>Assistant chats, including what the Assistant read for them, sync through your own iCloud in encrypted fields. This is <strong>on</strong> unless you turn off &ldquo;Sync chats with iCloud&rdquo;.</p>
+  </section>
+
+  <section>
+    <h2>Assistant device tools on iPhone</h2>
+    <p>These tools are available in Chat once a provider is connected. iOS asks for its own permission for things such as Photos, location, calendar, reminders, Health and alarms. Daypost asks as well.</p>
+    <p><strong>Looking:</strong> before the chat looks at your calendar, reminders, Health data, photo library (with its Photos tool), current location (also for the weather when no place is named), clipboard or your other chats, it asks you. &ldquo;Allow in This Chat&rdquo; covers that chat, though it may ask again after the app restarts. After &ldquo;Always Allow&rdquo; it does not ask again, also in tasks that run by themselves.</p>
+    <p><strong>Changing:</strong> before it adds, changes or deletes something in Calendar, Reminders, Health or Photos, replaces the clipboard, sets or cancels an alarm or timer, writes in another chat, listens through the microphone, or opens an app through a special link, it asks each time. &ldquo;Allow All Changes in This Chat&rdquo; stops that question in that chat, for that kind of thing. Ordinary web, map, phone, message, mail and settings links open without this question.</p>
+    <p>What you have not allowed, the tool refuses. Under Permissions you can set Health, Calendar, Reminders, Photos, Location, Clipboard and other chats to &ldquo;Always Allow&rdquo;, &ldquo;Ask in Each Chat&rdquo; or &ldquo;Never&rdquo;. The switch &ldquo;Ask Before Changes&rdquo; is on; if you turn it off, changes are made without asking.</p>
+    <p>Some things are not asked about: reading your journal (see above), maps, the weather for a named place, your music library, notifications, information about your device, analysing pictures, text and audio files, web pages, files and programs, and services you have connected.</p>
     <ul>
-      <li><strong>Weather:</strong> the place you ask about is sent to Apple Weather (WeatherKit). The forecast is then sent to your AI provider.</li>
-      <li><strong>Maps:</strong> searches and route endpoints are sent to Apple Maps. The results are then sent to your AI provider.</li>
-      <li><strong>Location:</strong> when you ask, your current location is sent to your AI provider.</li>
-      <li><strong>Home:</strong> accessory names, rooms, states and scenes are sent to your AI provider.</li>
-      <li><strong>NFC tags:</strong> the contents of tags you scan are sent to your AI provider.</li>
-      <li><strong>Clipboard:</strong> text, links or images you paste are sent to your AI provider.</li>
-      <li><strong>Music:</strong> the now-playing item and library matches are sent to your AI provider.</li>
-      <li><strong>Alarms, timers and notifications:</strong> only the ones the Assistant created are listed to your AI provider.</li>
-      <li><strong>Speak aloud and text analysis:</strong> these run on your device and send nothing.</li>
+      <li><strong>Weather and Maps:</strong> places, searches and route endpoints go to Apple; the results go to your AI provider.</li>
+      <li><strong>Location, clipboard, music, photos, calendar, reminders, Health and other chats:</strong> what the tool reads goes to your AI provider.</li>
+      <li><strong>Files, browser and Linux sandbox:</strong> the assistant can read files you give it or mount, open web pages, run programs and download software packages. These can send information to any site on the internet.</li>
+      <li><strong>Speech and text tools:</strong> they use Apple's speech and text services; what they produce can go to your AI provider.</li>
     </ul>
   </section>
 
   <section>
     <h2>Health data</h2>
-    <p>If you turn on the Assistant's Health tool and allow it in a chat, Daypost reads the Health data needed to answer your question and sends it to the AI provider you chose. Access is read only, and Daypost asks Health only for the data types the question needs. Daypost has no server and receives none of it.</p>
-    <p>Daypost never uses Health data for advertising, marketing or other use-based data mining. It never sells Health data or shares it with data brokers, and its analytics never include Health data.</p>
-    <p>Chats that mention Health data stay on your devices, and in your own iCloud only if you turned on chat sync. You can turn Health access off at any time in the Health app or in Settings &rarr; Privacy &amp; Security &rarr; Health.</p>
+    <p>Daypost reads Apple Health only if you allow it in iOS: for workout routes in Footprint, for the summaries you choose to add to an AI draft, and for questions you ask in Chat. What is used in a draft or a chat is sent to the AI provider you chose. In Chat on iPhone it can look at activity, workouts, sleep, heart rate, weight and water, and record steps, weight or water. It asks before it reads or records, as described above. No other Health data is read. Daypost has no server and receives none of it.</p>
+    <p>Daypost never uses Health data for advertising, marketing or other use-based data mining. It never sells Health data or shares it with data brokers.</p>
+    <p>A chat in which the assistant has looked at Health data stays on that iPhone: it is not synced to iCloud and not put into chat backups. Workout routes from Health are not saved to iCloud either. Versions before 1.3.1 could save such a route together with the day; it is taken out when that day is next saved on the iPhone that has the workout. What you write about your health yourself is part of your journal and syncs with it. You can turn Health access off at any time in the Health app or in Settings &rarr; Privacy &amp; Security &rarr; Health.</p>
   </section>
 
   <section>
     <h2>Voice</h2>
-    <p>Dictation in the Assistant uses Apple's on-device speech recognition, so your voice does not leave your device.</p>
+    <p>Dictation uses Apple's speech recognition. It runs on your device when your language supports that; otherwise, in Chat on iPhone, the audio can be sent to Apple. If you choose another voice recognition service, your audio is sent to it.</p>
     <p>Reading replies aloud uses Apple's built-in voices by default. If you choose a third-party voice service and add your own key, the text being read is sent to that service.</p>
   </section>
 
   <section>
     <h2>Connected services</h2>
-    <p>If you add MCP servers, or allow the Assistant to browse the web, Daypost sends the requests you or the Assistant make to those servers and websites. Sign-in tokens for them are stored in your Keychain.</p>
+    <p>If you add MCP servers or connectors, or use web browsing, Daypost sends the requests you or the assistant make to those servers and websites. On Mac, an email account you add is read from your mail server. Sign-in details are stored on your device or in your Keychain. If chat sync is on, your MCP server settings on iPhone are copied to your private iCloud database, including server addresses and any headers, tokens or environment values typed into them. They are not in end-to-end encrypted fields, and there is no separate switch that leaves them out.</p>
+  </section>
+
+  <section>
+    <h2>Connections Daypost makes</h2>
+    <p>These happen without you asking for an AI reply. Each service sees your device's IP address. Of these, only your own iCloud holds your journal. The developer receives nothing.</p>
+    <ul>
+      <li><strong>Apple:</strong> iCloud sync, the App Store (subscription status), and Apple Maps and Weather as described above.</li>
+      <li><strong>models.dev:</strong> a public list of AI models, fetched when you use Chat or set up a model.</li>
+      <li><strong>Software download servers (iPhone):</strong> the first time Chat is about to install a program package, Daypost tests the speed of public package servers, including servers in China, Europe, Japan and South Korea, and uses a fast one.</li>
+      <li><strong>Your AI providers:</strong> once connected, Daypost asks them from time to time for their list of models or your usage limit.</li>
+    </ul>
   </section>
 
   <section>
@@ -89,7 +140,7 @@
 
   <section>
     <h2>Data we collect</h2>
-    <p>None. This version of Daypost includes no analytics. If you email us for support, we use your email address and message only to reply to you, and we do not share them.</p>
+    <p>None. This version of Daypost sends no usage statistics. If you email us for support, we use your email address and message only to reply to you, and we do not share them.</p>
   </section>
 
   <section>
