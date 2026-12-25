@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>What Daypost can report</title>
+<meta name="description" content="Every usage event and crash field Daypost can send, from version 1.4.0.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main>
+  <header>
+    <p class="eyebrow"><a href="./">Daypost</a> · <a href="privacy.html">Privacy Policy</a> · <a href="privacy-zh.html" lang="zh-Hans">隐私政策</a></p>
+    <h1>What Daypost can report</h1>
+    <p class="lede">Every event and every value, from version 1.4.0. Nothing else can be sent.</p>
+    <p lang="zh-Hans">从 1.4.0 版起，Daypost 能发送的全部事件和取值，除此之外不能发送任何内容。</p>
+  </header>
+  <section>
+    <h2>Usage events</h2>
+    <div style="overflow-x:auto"><table>
+      <thead><tr><th>Event</th><th>Values it can carry</th></tr></thead>
+      <tbody>
+        <tr><td><code>onboarding_viewed</code></td><td>&mdash;</td></tr>
+        <tr><td><code>onboarding_step_completed</code></td><td><code>step</code>: welcome, location, photos, ai</td></tr>
+        <tr><td><code>onboarding_finished</code></td><td>&mdash;</td></tr>
+        <tr><td><code>onboarding_skipped</code></td><td><code>step</code>: welcome, location, photos, ai</td></tr>
+        <tr><td><code>permission_result</code></td><td><code>kind</code>: location, precise, always, photos, health, motion, notifications; <code>result</code>: granted, denied, limited, requested</td></tr>
+        <tr><td><code>tab_viewed</code></td><td><code>tab</code>: entry, today, journals, trips, footprint, me</td></tr>
+        <tr><td><code>entry_created</code></td><td><code>source</code>: manual, ai_draft, chat, shared, widget</td></tr>
+        <tr><td><code>entry_edited</code></td><td><code>source</code>: manual, ai_draft, chat, shared, widget</td></tr>
+        <tr><td><code>ai_setup_step</code></td><td><code>step</code>: provider_selected, key_saved, key_test_passed, key_test_failed, consent_shown, consent_agreed</td></tr>
+        <tr><td><code>ai_draft_requested</code></td><td>&mdash;</td></tr>
+        <tr><td><code>ai_draft_succeeded</code></td><td>&mdash;</td></tr>
+        <tr><td><code>ai_draft_failed</code></td><td><code>error_class</code>: no_data, missing_key, invalid_key, invalid_address, model_unavailable, rate_limited, quota_exhausted, provider_unavailable, network, rejected, refused, empty_response, other</td></tr>
+        <tr><td><code>footprint_day_opened</code></td><td>&mdash;</td></tr>
+        <tr><td><code>footprint_replay_played</code></td><td>&mdash;</td></tr>
+        <tr><td><code>footprint_overview_opened</code></td><td>&mdash;</td></tr>
+        <tr><td><code>footprint_place_renamed</code></td><td>&mdash;</td></tr>
+        <tr><td><code>footprint_share_tapped</code></td><td>&mdash;</td></tr>
+        <tr><td><code>trip_created</code></td><td>&mdash;</td></tr>
+        <tr><td><code>trip_import_started</code></td><td><code>kind</code>: link, text, screenshot</td></tr>
+        <tr><td><code>trip_import_succeeded</code></td><td><code>kind</code>: link, text, screenshot</td></tr>
+        <tr><td><code>trip_import_failed</code></td><td><code>reason_class</code>: not_a_link, link_blocked, link_has_no_text, offline, no_text, no_places, unreadable_reply, ai, other</td></tr>
+        <tr><td><code>trip_stop_added</code></td><td>&mdash;</td></tr>
+        <tr><td><code>assistant_opened</code></td><td><code>source</code>: today, entry, trip, me</td></tr>
+        <tr><td><code>assistant_turn</code></td><td><code>outcome</code>: answered, failed, stopped</td></tr>
+        <tr><td><code>assistant_tool</code></td><td><code>data</code>: basics, journal, footprint, trips, photos, calendar, web, email, mcp, memory, device; <code>outcome</code>: done, failed, declined, cancelled</td></tr>
+        <tr><td><code>widget_added</code></td><td>&mdash;</td></tr>
+        <tr><td><code>live_activity_started</code></td><td>&mdash;</td></tr>
+        <tr><td><code>app_opened</code></td><td><code>day_index</code>: d0, d1, d2_6, d7_13, d14_29, d30_plus</td></tr>
+        <tr><td><code>session_ended</code></td><td><code>length</code>: lt_10s, 10s_1m, 1m_5m, 5m_30m, gt_30m</td></tr>
+        <tr><td><code>page_opened</code></td><td><code>page</code>: launch, welcome, list, editor, calendar, media, map, search, tags, trash, on_this_day, chat, ai_draft, trips, trip, trip_import, footprint, footprint_day, footprint_overview, passport, globe, reports, year_pictures, me, settings, plus, export, import, other</td></tr>
+        <tr><td><code>milestone</code></td><td><code>kind</code>: first_entry, first_photo, first_footprint_day, first_trip, first_answer</td></tr>
+        <tr><td><code>launch_time</code></td><td><code>wait</code>: lt_1s, 1s_3s, 3s_10s, 10s_1m, 1m_10m, gt_10m</td></tr>
+        <tr><td><code>save_failed</code></td><td><code>stage</code>: draft, journal, media, upload</td></tr>
+        <tr><td><code>backup_state</code></td><td><code>state</code>: current, behind_1h, behind_1d, no_icloud, failed</td></tr>
+        <tr><td><code>first_download</code></td><td><code>outcome</code>: done, failed, left; <code>wait</code>: lt_1s, 1s_3s, 3s_10s, 10s_1m, 1m_10m, gt_10m</td></tr>
+        <tr><td><code>app_crashed</code></td><td><code>kind</code>: crash, exception, hang, vanished; <code>page</code>: launch, welcome, list, editor, calendar, media, map, search, tags, trash, on_this_day, chat, ai_draft, trips, trip, trip_import, footprint, footprint_day, footprint_overview, passport, globe, reports, year_pictures, me, settings, plus, export, import, other; <code>phase</code>: starting, front, background</td></tr>
+      </tbody>
+    </table></div>
+  </section>
+  <section>
+    <h2>With every event</h2>
+    <p>App version and build, App Store or TestFlight, iPhone, iPad or Mac, system version, device model, one of the app's eight languages, the two letters of the region set on the device, the time, a random number for the event, and the random ID of this copy of the app.</p>
+  </section>
+  <section>
+    <h2>In a crash report</h2>
+    <p>The kind of end (crash, exception, not answering, or gone without a word), the page that was open, whether the app was starting, in front or in the background, the system's own number for the error, and up to 40 places in the program: the name and ID of the program file and a position in it. The wording of an error is never kept or sent.</p>
+  </section>
+</main>
+</body>
+</html>

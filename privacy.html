@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Daypost Privacy Policy</title>
-<meta name="description" content="Daypost privacy policy: no account, no Daypost server, no tracking. AI is optional and sends data from your device to the provider you set up.">
+<meta name="description" content="Daypost privacy policy: no account, no ads, and your journal is never sent to us. Usage statistics and crash reports go without your name and can be turned off. AI is optional and sends data from your device to the provider you set up.">
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
@@ -12,12 +12,13 @@
   <header>
     <p class="eyebrow"><a href="./">Daypost</a> · <a href="privacy-zh.html" lang="zh-Hans" hreflang="zh-Hans">中文</a></p>
     <h1>Privacy Policy</h1>
-    <p class="lede">Last updated: December 24, 2026</p>
+    <p class="lede">Last updated: December 25, 2026</p>
   </header>
 
   <section>
     <h2>The short version</h2>
-    <p>Daypost has no account and no server, and it does no advertising or tracking. The developer never receives your journal, your photos, your locations or your chats, and never sells or shares them.</p>
+    <p>Daypost has no account and shows no ads. The developer never receives your journal, your photos, your locations or your chats, and never sells or shares them.</p>
+    <p>From version 1.4.0, Daypost can send us usage statistics and crash reports, without your name. They never contain anything from your journal, you see them explained before the first one is sent, and you can turn them off.</p>
     <p>Your journal stays on your devices and in your own iCloud. The app also uses services from Apple and a few public services such as software download servers; they are listed below.</p>
     <p>AI is optional and stays off until you connect a provider that <strong>you</strong> choose. Once you have connected one, the chat on iPhone can read your journal without asking you first: entries, places, trips, Footprint and the photos of a day. Before it looks at other personal things on your iPhone or changes something there, it asks you, unless you have told it not to. This page says exactly what each feature sends.</p>
   </section>
@@ -106,7 +107,7 @@
 
   <section>
     <h2>Health data</h2>
-    <p>Daypost reads Apple Health only if you allow it in iOS: for workout routes in Footprint, for the summaries you choose to add to an AI draft, and for questions you ask in Chat. What is used in a draft or a chat is sent to the AI provider you chose. In Chat on iPhone it can look at activity, workouts, sleep, heart rate, weight and water, and record steps, weight or water. It asks before it reads or records, as described above. No other Health data is read. Daypost has no server and receives none of it.</p>
+    <p>Daypost reads Apple Health only if you allow it in iOS: for workout routes in Footprint, for the summaries you choose to add to an AI draft, and for questions you ask in Chat. What is used in a draft or a chat is sent to the AI provider you chose. In Chat on iPhone it can look at activity, workouts, sleep, heart rate, weight and water, and record steps, weight or water. It asks before it reads or records, as described above. No other Health data is read. We receive none of it.</p>
     <p>Daypost never uses Health data for advertising, marketing or other use-based data mining. It never sells Health data or shares it with data brokers.</p>
     <p>From version 1.3.1, once the assistant has looked at Health data in a chat, nothing more of that chat is synced to iCloud, and new chat backups leave that chat out. What was synced or backed up before is not changed. Workout routes from Health are not saved to iCloud either. Versions before 1.3.1 could save such a route together with the day; it is taken out when that day is next saved on the iPhone that has the workout. What you write about your health yourself is part of your journal and syncs with it. You can turn Health access off at any time in the Health app or in Settings &rarr; Privacy &amp; Security &rarr; Health.</p>
   </section>
@@ -124,7 +125,7 @@
 
   <section>
     <h2>Connections Daypost makes</h2>
-    <p>These happen without you asking for an AI reply. Each service sees your device's IP address. Of these, only your own iCloud holds your journal. The developer receives nothing.</p>
+    <p>These happen without you asking for an AI reply. Each service sees your device's IP address. Of these, only your own iCloud holds your journal. The developer receives nothing from them. Usage statistics and crash reports are described below.</p>
     <ul>
       <li><strong>Apple:</strong> iCloud sync, the App Store (subscription status), and Apple Maps and Weather as described above.</li>
       <li><strong>models.dev:</strong> a public list of AI models, fetched when you use Chat or set up a model.</li>
@@ -139,8 +140,17 @@
   </section>
 
   <section>
-    <h2>Data we collect</h2>
-    <p>None. This version of Daypost sends no usage statistics. If you email us for support, we use your email address and message only to reply to you, and we do not share them.</p>
+    <h2>Usage statistics and crash reports</h2>
+    <p>From version 1.4.0, Daypost can send us usage statistics and crash reports, without your name. They show us which features are used, where people get stuck, and whether and where the app crashes. Earlier versions send nothing.</p>
+    <ul>
+      <li><strong>Statistics</strong> say that something happened, taken from a fixed list: for example that a page was opened, an entry was created, an AI draft failed and which kind of failure it was, whether you allowed a permission, how long the app was open, or whether your journal is backed up. <a href="reports.html">Here is the whole list.</a></li>
+      <li><strong>Crash reports</strong> say that the app crashed or stopped responding, on which page, the kind of error, and the places in the program where it happened.</li>
+      <li><strong>With both go</strong> the version and build of the app and whether it came from the App Store or TestFlight, the version of the system, the kind of device and its model, the language of the app, the region set on the device, the time, a random number for each report, and a random ID that Daypost makes up for your copy of the app. The ID is not connected to your name, your Apple Account or an advertising identifier.</li>
+      <li><strong>Never sent:</strong> the text or titles of entries, photos, videos or recordings, coordinates or routes, names of places or trips, what you ask the AI or what it answers, Health data, passwords or keys, file names, or the wording of error messages.</li>
+    </ul>
+    <p>When you first open version 1.4.0, Daypost explains this and shows a switch before anything is sent. In the European Economic Area, the United Kingdom and Switzerland, and on devices without a region, the switch starts off; elsewhere it starts on. You can change it at any time under Me &rarr; Privacy (on the Mac: Settings &rarr; Privacy), and see there the last 200 reports since the app was opened. When you turn it off, no new report is made or sent, and what was waiting and the ID are deleted from your device; one that is already on its way can still arrive.</p>
+    <p>PostHog receives and stores this data for us on servers in the European Union. As with every connection, a server sees your IP address when the data arrives; it is not stored, and no location is worked out from it. The data is kept for up to one year. We do not use it for advertising, do not connect it with who you are, and do not sell it. If you want what is stored under your ID deleted, copy the ID shown in the app and email it to us. Copy it before you turn the switch off or reset the ID: after that the app no longer has it.</p>
+    <p>If you email us, we use your email address and message only to reply to you, and we do not share them.</p>
   </section>
 
   <section>
